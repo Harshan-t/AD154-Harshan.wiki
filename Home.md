@@ -16,7 +16,7 @@ To check if the configure is done:
 
 git init
 
-git add <File-name>
+git add (File-name)
 
 git commit -m "Message"
 
